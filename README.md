@@ -4,11 +4,12 @@ End-to-End Data Analysis Project: data cleaning, 6 interactive dashboards and bu
 
 📁 Project Structure
 ├── Myntra_Sales_Analytics_Dashboard.xlsx # Cleaned data, PivotTables and dashboards
-├── 1_excel-_overview.png ... 7_excel-revenue.png # Dashboard screenshots
+├── 1 excel-overview.png ... 7 excel-revenue.png # Dashboard screenshots
 └── README.md
 
 🎯 Project Overview
 This project analyses 5,250 order lines to answer key business questions:
+
 Orders: How many orders are delivered, cancelled or returned?
 Product: Which brands, categories, styles and sizes sell the most?
 Delivery: Why are customers returning products?
@@ -23,29 +24,38 @@ Settlements - Stacked 12 files into one table and resolved 1,386 duplicate recor
 
 📊 Part 2: Dashboards
 
+### Overview
+![Overview Dashboard](1%20excel-overview.png)
+
 ### 1. Orders & Fulfilment
 KPIs: Total Orders · Delivered · Cancelled · RTO · Returns
-![Orders Dashboard](1_excel-_overview.png)
+
+![Orders Dashboard](2%20excel-order.png)
 
 ### 2. Product & Brand Performance
 KPIs: Total Brands · Article Types · Styles · Top Brand · Top Article Type
-![Product Dashboard](2_excel-product.png)
+
+![Product Dashboard](3%20excel-product.png)
 
 ### 3. Delivery & Returns
 KPIs: Total Delivered · Delivery Rate · RTO · RTO Rate · Returns
-![Delivery Dashboard](3_excel-delivery.png)
+
+![Delivery Dashboard](4%20excel-delivery.png)
 
 ### 4. Settlement & Payout
 KPIs: Settled Amount · Pending Amount · Settled Orders · Pending Orders
-![Settlement Dashboard](4_excel-settlement.png)
+
+![Settlement Dashboard](5%20excel-settlemet.png)
 
 ### 5. Time Analysis
 KPIs: Total Orders · Revenue · Weekend Orders % · Peak Weekday · Peak Hour
-![Time Dashboard](5_excel-time.png)
+
+![Time Dashboard](6%20excel-time.png)
 
 ### 6. Revenue
 KPIs: Gross MRP · Total Discount · Total Revenue · Return Value · Net Revenue
-![Revenue Dashboard](6_excel-revenue.png)
+
+![Revenue Dashboard](7%20excel-revenue.png)
 
 💡 Key Business Insights
 ✅ 4,510 of 5,250 orders were delivered (86%); 640 were cancelled and 100 were RTO
